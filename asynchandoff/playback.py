@@ -17,6 +17,9 @@ def main():
     p.add_argument("--output", type=Path, required=True)
     p.add_argument("--ready-after", type=float, default=0)
     p.add_argument("--seed", type=int, default=225700)
+    from .postprocess.io import add_arguments, preflight, export_processed
+
+    add_arguments(p)
     p.add_argument(
         "--token-length",
         type=int,
@@ -24,6 +27,7 @@ def main():
         help="Recorded source token count; defines the original finite horizon",
     )
     a = p.parse_args()
+    preflight(a, p)
     if a.ready_after < 0:
         p.error("--ready-after must be nonnegative")
     if a.output.exists() or a.output.with_suffix(".json").exists():
@@ -92,19 +96,29 @@ def main():
     a.output.parent.mkdir(parents=True, exist_ok=True)
     with a.output.open("xb") as f:
         np.savez_compressed(f, **arrays)
-    a.output.with_suffix(".json").write_text(
-        json.dumps(
-            dict(
-                query=query,
-                stats=stats,
-                cached_target=True,
-                readiness_replayed=True,
-                checkpoint_SHA256=hashlib.sha256(a.checkpoint.read_bytes()).hexdigest(),
-            ),
-            indent=2,
-        )
+    report = dict(
+        query=query,
+        stats=stats,
+        cached_target=True,
+        readiness_replayed=True,
+        checkpoint_SHA256=hashlib.sha256(a.checkpoint.read_bytes()).hexdigest(),
     )
-    print(a.output)
+    sidecar = a.output.with_suffix(".json")
+    sidecar.write_text(json.dumps(report, indent=2))
+    try:
+        postprocessing = export_processed(a.output, arrays, a)
+    except Exception as error:
+        report["postprocessing"] = dict(
+            enabled=not a.no_postprocess,
+            failed=True,
+            error=str(error),
+            raw_motion_retained=True,
+        )
+        sidecar.write_text(json.dumps(report, indent=2))
+        raise
+    report["postprocessing"] = postprocessing
+    sidecar.write_text(json.dumps(report, indent=2))
+    print(postprocessing["preferred_motion_output"])
 
 
 if __name__ == "__main__":

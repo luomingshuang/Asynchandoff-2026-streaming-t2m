@@ -67,7 +67,11 @@ def main():
     for name in ["history", "target", "checkpoint", "output"]:
         p.add_argument("--" + name, required=True, type=Path)
     p.add_argument("--gaps", type=int, nargs="+", default=[4, 6, 8, 12, 16, 24, 32])
+    from .postprocess.io import add_arguments, preflight, export_processed
+
+    add_arguments(p)
     args = p.parse_args()
+    preflight(args, p)
     if args.output.exists() or args.output.with_suffix(".json").exists():
         p.error("Output already exists; use a new path")
     output, report = build(
@@ -82,6 +86,20 @@ def main():
         raise SystemExit("No admissible bridge; rejection retained in JSON")
     with args.output.open("xb") as stream:
         np.save(stream, output)
+    try:
+        report["postprocessing"] = export_processed(
+            args.output, {"features": output}, args
+        )
+    except Exception as error:
+        report["postprocessing"] = dict(
+            enabled=not args.no_postprocess,
+            failed=True,
+            error=str(error),
+            raw_motion_retained=True,
+        )
+        args.output.with_suffix(".json").write_text(json.dumps(report, indent=2))
+        raise
+    args.output.with_suffix(".json").write_text(json.dumps(report, indent=2))
     print(json.dumps({k: v for k, v in report.items() if k != "attempts"}, indent=2))
 
 
