@@ -1,0 +1,565 @@
+{
+  "scope": "Selected fresh multi-command qualitative demonstrations; separate from frozen paper benchmarks",
+  "featured_cases": {
+    "case1": {
+      "provider": "MotionGPT3",
+      "commands": [
+        {
+          "text": "A person walks forward.",
+          "seed": 347000,
+          "start_frame": 0,
+          "frames": 272,
+          "target_native_exact": true,
+          "full_target": true,
+          "ready_s": 0.5928007960319519,
+          "first_response_s": 0.5136303659528494,
+          "unserved_s": 1.8,
+          "errors": [
+            {
+              "stage": "late_anchor",
+              "error": "Reserved history no longer matches actual playback"
+            }
+          ],
+          "raw_sha256": "3fd7c8281eb2f494c13eb84d82ada790c158846ef1fece27255f3305d5a6edba",
+          "mesh_fit": {
+            "mean_joint_fit_error_m": 0.015022389590740204,
+            "P95_joint_fit_error_m": 0.032070276886224734,
+            "no_temporal_smoothing": true,
+            "no_contact_repair": true,
+            "frames": 272
+          }
+        },
+        {
+          "text": "A person jumps forward once.",
+          "seed": 347001,
+          "start_frame": 272,
+          "frames": 272,
+          "target_native_exact": true,
+          "full_target": true,
+          "ready_s": 0.2657950110733509,
+          "first_response_s": 0.36072688177227974,
+          "unserved_s": 0.8,
+          "errors": [],
+          "raw_sha256": "2040f832774f4edfd77d1a41a1015ae3afb3671b5686d1332cda07327a8fb09a",
+          "mesh_fit": {
+            "mean_joint_fit_error_m": 0.015914881601929665,
+            "P95_joint_fit_error_m": 0.034622417390346494,
+            "no_temporal_smoothing": true,
+            "no_contact_repair": true,
+            "frames": 272
+          }
+        },
+        {
+          "text": "A person waves with the left hand.",
+          "seed": 347002,
+          "start_frame": 544,
+          "frames": 272,
+          "target_native_exact": true,
+          "full_target": true,
+          "ready_s": 0.27126913890242577,
+          "first_response_s": 0.36099054105579853,
+          "unserved_s": 0.8,
+          "errors": [],
+          "raw_sha256": "af15a1ca835b2a4c04c683a719d151d550da92957dd94f52f3efe4bf1b4f6a64",
+          "mesh_fit": {
+            "mean_joint_fit_error_m": 0.016905151307582855,
+            "P95_joint_fit_error_m": 0.03609954565763472,
+            "no_temporal_smoothing": true,
+            "no_contact_repair": true,
+            "frames": 272
+          }
+        },
+        {
+          "text": "A person walks backward.",
+          "seed": 347003,
+          "start_frame": 816,
+          "frames": 272,
+          "target_native_exact": true,
+          "full_target": true,
+          "ready_s": 0.27163267508149147,
+          "first_response_s": 0.36625130847096443,
+          "unserved_s": 1.0,
+          "errors": [],
+          "raw_sha256": "9923f4b51aa13f217653c39c082735ed09e087864bda4f47090b33ad68736ebf",
+          "mesh_fit": {
+            "mean_joint_fit_error_m": 0.01570526883006096,
+            "P95_joint_fit_error_m": 0.03262253161519766,
+            "no_temporal_smoothing": true,
+            "no_contact_repair": true,
+            "frames": 272
+          }
+        }
+      ],
+      "video": "live-four-command-case1.mp4"
+    },
+    "case3": {
+      "provider": "MotionGPT3",
+      "commands": [
+        {
+          "text": "A person jogs forward.",
+          "seed": 347008,
+          "start_frame": 0,
+          "frames": 272,
+          "target_native_exact": true,
+          "full_target": true,
+          "ready_s": 0.26388354785740376,
+          "first_response_s": 0.36361946538090706,
+          "unserved_s": 0.8,
+          "errors": [],
+          "raw_sha256": "fffa127e92ebdb9d49bb5ec78e15e6fd7ed891cd3835747a439d1ba844610467",
+          "mesh_fit": {
+            "mean_joint_fit_error_m": 0.016292016953229904,
+            "P95_joint_fit_error_m": 0.0334232896566391,
+            "no_temporal_smoothing": true,
+            "no_contact_repair": true,
+            "frames": 272
+          }
+        },
+        {
+          "text": "A person kicks forward with the right leg.",
+          "seed": 347009,
+          "start_frame": 272,
+          "frames": 272,
+          "target_native_exact": true,
+          "full_target": true,
+          "ready_s": 0.2722523994743824,
+          "first_response_s": 0.36575060710310936,
+          "unserved_s": 0.8,
+          "errors": [],
+          "raw_sha256": "a37b0fc0838b0c5e78d7307bd39e358a17cb367c60c500d3526b97667b26bf41",
+          "mesh_fit": {
+            "mean_joint_fit_error_m": 0.01860986463725567,
+            "P95_joint_fit_error_m": 0.038548012450337406,
+            "no_temporal_smoothing": true,
+            "no_contact_repair": true,
+            "frames": 272
+          }
+        },
+        {
+          "text": "A person bows forward.",
+          "seed": 347010,
+          "start_frame": 544,
+          "frames": 272,
+          "target_native_exact": true,
+          "full_target": true,
+          "ready_s": 0.2683020494878292,
+          "first_response_s": 0.36184651777148247,
+          "unserved_s": 0.8,
+          "errors": [],
+          "raw_sha256": "ed77557f8532e09aba51d22ce9df9bee2ef09fb1d61fd92d1552d0f2defe2547",
+          "mesh_fit": {
+            "mean_joint_fit_error_m": 0.018301136791706085,
+            "P95_joint_fit_error_m": 0.039808563143014904,
+            "no_temporal_smoothing": true,
+            "no_contact_repair": true,
+            "frames": 272
+          }
+        },
+        {
+          "text": "A person walks slowly.",
+          "seed": 347011,
+          "start_frame": 816,
+          "frames": 272,
+          "target_native_exact": true,
+          "full_target": true,
+          "ready_s": 0.2661575321108103,
+          "first_response_s": 0.3620424196124077,
+          "unserved_s": 0.8,
+          "errors": [],
+          "raw_sha256": "9a53d5c841c558901e12a569c45faa8a0db7cd9e11928b8cef4e9d439932b1c8",
+          "mesh_fit": {
+            "mean_joint_fit_error_m": 0.016685454174876213,
+            "P95_joint_fit_error_m": 0.03645657151937484,
+            "no_temporal_smoothing": true,
+            "no_contact_repair": true,
+            "frames": 272
+          }
+        }
+      ],
+      "video": "live-four-command-case3.mp4"
+    },
+    "hiflow": {
+      "provider": "MotionHiFlow",
+      "commands": [
+        {
+          "text": "A person walks forward.",
+          "start_frame": 0,
+          "frames": 272,
+          "seed": 348000,
+          "target_native_exact": true,
+          "full_target": true,
+          "ready_s": 0.6616597399115562,
+          "first_response_s": 0.36189749650657177,
+          "unserved_s": 0.9500000000000001,
+          "errors": [],
+          "raw_sha256": "c0b4218fa7e0b6bf4c0386690365b74deacb669f202a35018ed821b595bccfa6",
+          "mesh_fit": {
+            "mean_joint_fit_error_m": 0.016634579747915268,
+            "P95_joint_fit_error_m": 0.035953941941261267,
+            "no_temporal_smoothing": true,
+            "no_contact_repair": true,
+            "frames": 272
+          }
+        },
+        {
+          "text": "A person jumps forward once.",
+          "start_frame": 272,
+          "frames": 272,
+          "seed": 348001,
+          "target_native_exact": true,
+          "full_target": true,
+          "ready_s": 0.20844150707125664,
+          "first_response_s": 0.366936270147562,
+          "unserved_s": 4.9,
+          "errors": [],
+          "raw_sha256": "48a7166c35e8db0cdad9494c218d5d02d63ab1411adf3b37e5a6313a1bfe975e",
+          "mesh_fit": {
+            "mean_joint_fit_error_m": 0.015357079915702343,
+            "P95_joint_fit_error_m": 0.03283864166587591,
+            "no_temporal_smoothing": true,
+            "no_contact_repair": true,
+            "frames": 272
+          }
+        },
+        {
+          "text": "A person waves with the left hand.",
+          "start_frame": 544,
+          "frames": 272,
+          "seed": 348002,
+          "target_native_exact": true,
+          "full_target": true,
+          "ready_s": 0.20667721517384052,
+          "first_response_s": 0.3652223702520132,
+          "unserved_s": 0.8,
+          "errors": [],
+          "raw_sha256": "42714490f6be8f38f207e857ee7e6c99d2982a3cd5a6903801a44e66cb947da2",
+          "mesh_fit": {
+            "mean_joint_fit_error_m": 0.01883501000702381,
+            "P95_joint_fit_error_m": 0.037074099853634836,
+            "no_temporal_smoothing": true,
+            "no_contact_repair": true,
+            "frames": 272
+          }
+        },
+        {
+          "text": "A person walks backward.",
+          "start_frame": 816,
+          "frames": 272,
+          "seed": 348003,
+          "target_native_exact": true,
+          "full_target": true,
+          "ready_s": 0.2059643194079399,
+          "first_response_s": 0.3659310434013605,
+          "unserved_s": 0.8,
+          "errors": [],
+          "raw_sha256": "15f301bb882f437447fc203e7b193e6b7f107ba122e562eff7f56600f2b719fb",
+          "mesh_fit": {
+            "mean_joint_fit_error_m": 0.01608342118561268,
+            "P95_joint_fit_error_m": 0.03432332426309585,
+            "no_temporal_smoothing": true,
+            "no_contact_repair": true,
+            "frames": 272
+          }
+        }
+      ],
+      "video": "live-hiflow-four-command.mp4",
+      "native_adaptation": "Provider native features converted to float32 at runtime boundary; unchanged thereafter."
+    }
+  },
+  "candidates": [
+    {
+      "group": 1,
+      "commands": [
+        {
+          "text": "A person walks forward.",
+          "seed": 347000,
+          "start_frame": 0,
+          "frames": 272,
+          "target_native_exact": true,
+          "full_target": true,
+          "ready_s": 0.5928007960319519,
+          "first_response_s": 0.5136303659528494,
+          "unserved_s": 1.8,
+          "errors": [
+            {
+              "stage": "late_anchor",
+              "error": "Reserved history no longer matches actual playback"
+            }
+          ],
+          "raw_sha256": "3fd7c8281eb2f494c13eb84d82ada790c158846ef1fece27255f3305d5a6edba",
+          "mesh_fit": {
+            "mean_joint_fit_error_m": 0.015022389590740204,
+            "P95_joint_fit_error_m": 0.032070276886224734,
+            "no_temporal_smoothing": true,
+            "no_contact_repair": true,
+            "frames": 272
+          }
+        },
+        {
+          "text": "A person jumps forward once.",
+          "seed": 347001,
+          "start_frame": 272,
+          "frames": 272,
+          "target_native_exact": true,
+          "full_target": true,
+          "ready_s": 0.2657950110733509,
+          "first_response_s": 0.36072688177227974,
+          "unserved_s": 0.8,
+          "errors": [],
+          "raw_sha256": "2040f832774f4edfd77d1a41a1015ae3afb3671b5686d1332cda07327a8fb09a",
+          "mesh_fit": {
+            "mean_joint_fit_error_m": 0.015914881601929665,
+            "P95_joint_fit_error_m": 0.034622417390346494,
+            "no_temporal_smoothing": true,
+            "no_contact_repair": true,
+            "frames": 272
+          }
+        },
+        {
+          "text": "A person waves with the left hand.",
+          "seed": 347002,
+          "start_frame": 544,
+          "frames": 272,
+          "target_native_exact": true,
+          "full_target": true,
+          "ready_s": 0.27126913890242577,
+          "first_response_s": 0.36099054105579853,
+          "unserved_s": 0.8,
+          "errors": [],
+          "raw_sha256": "af15a1ca835b2a4c04c683a719d151d550da92957dd94f52f3efe4bf1b4f6a64",
+          "mesh_fit": {
+            "mean_joint_fit_error_m": 0.016905151307582855,
+            "P95_joint_fit_error_m": 0.03609954565763472,
+            "no_temporal_smoothing": true,
+            "no_contact_repair": true,
+            "frames": 272
+          }
+        },
+        {
+          "text": "A person walks backward.",
+          "seed": 347003,
+          "start_frame": 816,
+          "frames": 272,
+          "target_native_exact": true,
+          "full_target": true,
+          "ready_s": 0.27163267508149147,
+          "first_response_s": 0.36625130847096443,
+          "unserved_s": 1.0,
+          "errors": [],
+          "raw_sha256": "9923f4b51aa13f217653c39c082735ed09e087864bda4f47090b33ad68736ebf",
+          "mesh_fit": {
+            "mean_joint_fit_error_m": 0.01570526883006096,
+            "P95_joint_fit_error_m": 0.03262253161519766,
+            "no_temporal_smoothing": true,
+            "no_contact_repair": true,
+            "frames": 272
+          }
+        }
+      ]
+    },
+    {
+      "group": 2,
+      "commands": [
+        {
+          "text": "A person walks forward.",
+          "seed": 347004,
+          "start_frame": 0,
+          "frames": 272,
+          "target_native_exact": true,
+          "full_target": true,
+          "ready_s": 0.2676223162561655,
+          "first_response_s": 0.36120534129440784,
+          "unserved_s": 0.8,
+          "errors": [],
+          "raw_sha256": "ab6506ba563baaaec34a358dd29c35e33dfbb4358004d58abe85d7aef0d8d2e2",
+          "mesh_fit": {
+            "mean_joint_fit_error_m": 0.015624478459358215,
+            "P95_joint_fit_error_m": 0.03337064292281866,
+            "no_temporal_smoothing": true,
+            "no_contact_repair": true,
+            "frames": 272
+          }
+        },
+        {
+          "text": "A person squats down and stands up.",
+          "seed": 347005,
+          "start_frame": 272,
+          "frames": 272,
+          "target_native_exact": true,
+          "full_target": true,
+          "ready_s": 0.2690574564039707,
+          "first_response_s": 0.36256937496364117,
+          "unserved_s": 0.8,
+          "errors": [],
+          "raw_sha256": "55fe1cde810df082ce6f800f19e7c6658b835abf9e0ecfcc18f0ab83c4d52e02",
+          "mesh_fit": {
+            "mean_joint_fit_error_m": 0.016453538089990616,
+            "P95_joint_fit_error_m": 0.03386246133595703,
+            "no_temporal_smoothing": true,
+            "no_contact_repair": true,
+            "frames": 272
+          }
+        },
+        {
+          "text": "A person raises both arms.",
+          "seed": 347006,
+          "start_frame": 544,
+          "frames": 272,
+          "target_native_exact": true,
+          "full_target": true,
+          "ready_s": 0.2694979254156351,
+          "first_response_s": 0.36358279921114445,
+          "unserved_s": 0.8,
+          "errors": [],
+          "raw_sha256": "82cbe47e24fbde5e09f0d89904d943b1dfb37d48c405b6639be4ee31cf1ca7d1",
+          "mesh_fit": {
+            "mean_joint_fit_error_m": 0.016954096034169197,
+            "P95_joint_fit_error_m": 0.03613302372395992,
+            "no_temporal_smoothing": true,
+            "no_contact_repair": true,
+            "frames": 272
+          }
+        },
+        {
+          "text": "A person turns around.",
+          "seed": 347007,
+          "start_frame": 816,
+          "frames": 272,
+          "target_native_exact": true,
+          "full_target": true,
+          "ready_s": 0.26689207181334496,
+          "first_response_s": 0.4111301302909851,
+          "unserved_s": 0.8500000000000001,
+          "errors": [],
+          "raw_sha256": "5405ea8a8a97769453911718182b79632cdae09baded037b92eba0d2254ed5f3",
+          "mesh_fit": {
+            "mean_joint_fit_error_m": 0.016043677926063538,
+            "P95_joint_fit_error_m": 0.033970714174211,
+            "no_temporal_smoothing": true,
+            "no_contact_repair": true,
+            "frames": 272
+          }
+        }
+      ]
+    },
+    {
+      "group": 3,
+      "commands": [
+        {
+          "text": "A person jogs forward.",
+          "seed": 347008,
+          "start_frame": 0,
+          "frames": 272,
+          "target_native_exact": true,
+          "full_target": true,
+          "ready_s": 0.26388354785740376,
+          "first_response_s": 0.36361946538090706,
+          "unserved_s": 0.8,
+          "errors": [],
+          "raw_sha256": "fffa127e92ebdb9d49bb5ec78e15e6fd7ed891cd3835747a439d1ba844610467",
+          "mesh_fit": {
+            "mean_joint_fit_error_m": 0.016292016953229904,
+            "P95_joint_fit_error_m": 0.0334232896566391,
+            "no_temporal_smoothing": true,
+            "no_contact_repair": true,
+            "frames": 272
+          }
+        },
+        {
+          "text": "A person kicks forward with the right leg.",
+          "seed": 347009,
+          "start_frame": 272,
+          "frames": 272,
+          "target_native_exact": true,
+          "full_target": true,
+          "ready_s": 0.2722523994743824,
+          "first_response_s": 0.36575060710310936,
+          "unserved_s": 0.8,
+          "errors": [],
+          "raw_sha256": "a37b0fc0838b0c5e78d7307bd39e358a17cb367c60c500d3526b97667b26bf41",
+          "mesh_fit": {
+            "mean_joint_fit_error_m": 0.01860986463725567,
+            "P95_joint_fit_error_m": 0.038548012450337406,
+            "no_temporal_smoothing": true,
+            "no_contact_repair": true,
+            "frames": 272
+          }
+        },
+        {
+          "text": "A person bows forward.",
+          "seed": 347010,
+          "start_frame": 544,
+          "frames": 272,
+          "target_native_exact": true,
+          "full_target": true,
+          "ready_s": 0.2683020494878292,
+          "first_response_s": 0.36184651777148247,
+          "unserved_s": 0.8,
+          "errors": [],
+          "raw_sha256": "ed77557f8532e09aba51d22ce9df9bee2ef09fb1d61fd92d1552d0f2defe2547",
+          "mesh_fit": {
+            "mean_joint_fit_error_m": 0.018301136791706085,
+            "P95_joint_fit_error_m": 0.039808563143014904,
+            "no_temporal_smoothing": true,
+            "no_contact_repair": true,
+            "frames": 272
+          }
+        },
+        {
+          "text": "A person walks slowly.",
+          "seed": 347011,
+          "start_frame": 816,
+          "frames": 272,
+          "target_native_exact": true,
+          "full_target": true,
+          "ready_s": 0.2661575321108103,
+          "first_response_s": 0.3620424196124077,
+          "unserved_s": 0.8,
+          "errors": [],
+          "raw_sha256": "9a53d5c841c558901e12a569c45faa8a0db7cd9e11928b8cef4e9d439932b1c8",
+          "mesh_fit": {
+            "mean_joint_fit_error_m": 0.016685454174876213,
+            "P95_joint_fit_error_m": 0.03645657151937484,
+            "no_temporal_smoothing": true,
+            "no_contact_repair": true,
+            "frames": 272
+          }
+        }
+      ]
+    }
+  ],
+  "selection": "Groups 1 and 3 selected after inspecting target poses: recognizable locomotion, left-hand wave, kick and bow; group 2 retained in candidate records but weaker arm-raise semantics. An additional fresh MotionHiFlow sequence shows actual response-before-target generation. All four commands retained.",
+  "checkpoint_sha256": "c49b0d746f61173f14299a873ac5aa9cbe4f962574defa2e12b8f2babca81a20",
+  "cached_targets": false,
+  "replayed_readiness": false,
+  "fps": 20,
+  "history_carried_within_each_group": true,
+  "model_load_time_excluded": true,
+  "all_wall_grid_frames_retained": true,
+  "between_commands": "Successive per-command player windows; terminal displayed history carried forward. Small controller setup intervals between windows are not GPU-generation latency measurements.",
+  "rendering": "SMPL-H fitted to original 22 joints; neutral shape and hands; no temporal smoothing/contact repair. Root-follow camera. Surface fitting error is included per command.",
+  "upstream_assets_rehosted": false,
+  "video_files": {
+    "live-four-command-case1.mp4": {
+      "width": 1280,
+      "height": 720,
+      "r_frame_rate": "20/1",
+      "nb_read_frames": "1088",
+      "sha256": "e4296c189a6627a42d181ddcecfb9c6e81c9c27d254a68e331edc29a054e3ee0"
+    },
+    "live-four-command-case3.mp4": {
+      "width": 1280,
+      "height": 720,
+      "r_frame_rate": "20/1",
+      "nb_read_frames": "1088",
+      "sha256": "0fa4f82e0aac451689cdca905da54849c49416e2466f3a6290e78b4c75dbb05e"
+    },
+    "live-hiflow-four-command.mp4": {
+      "width": 1280,
+      "height": 720,
+      "r_frame_rate": "20/1",
+      "nb_read_frames": "1088",
+      "sha256": "5d7ad3f658f7cb13583d103ad7fbd9c6b8c481ee735f4dfa1fa1d46834325e04"
+    }
+  }
+}
