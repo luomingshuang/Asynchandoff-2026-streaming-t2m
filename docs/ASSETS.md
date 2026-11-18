@@ -18,7 +18,7 @@ The package does not download weights or accept upstream access terms automatica
 5. Matching normalization statistics for domain initialization, and selected connector checkpoints or trained replacements.
 6. For exact full-test replay: original query plans, cached targets/readiness, FD fallback samples and reference embeddings.
 
-Generated capture caches, original full-test caches and trained AsyncHandoff checkpoints are **not included in this source release**. Third-party pretrained weights alone do not reconstruct these artifacts. Source hashes and schemas document the dependency instead of implying that a download link exists.
+The two selected trained AsyncHandoff checkpoints are included under `checkpoints/` with verified hashes. Generated capture caches and original full-test caches are **not included in this source release**. Third-party pretrained weights alone do not reconstruct these artifacts. Source hashes and schemas document the dependency instead of implying that a download link exists.
 
 ## Environment variables
 
