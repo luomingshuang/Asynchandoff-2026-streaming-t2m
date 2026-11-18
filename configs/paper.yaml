@@ -1,0 +1,22 @@
+method: entry_plus_history
+fps: 20
+representation: HumanML3D_native263
+history_frames: 13
+width: 96
+trainable_parameters: 189188
+gap_candidates: [4, 6, 8, 12, 16, 24, 32]
+reservation:
+  completed_timing_window: 32
+  quantile: 0.95
+  initial_seconds: 0.20
+  margin_frames: 2
+  minimum_frames: 4
+  maximum_requested_frames: 12
+base_checkpoint:
+  selected_update: 800
+  sha256: c49b0d746f61173f14299a873ac5aa9cbe4f962574defa2e12b8f2babca81a20
+jerk_aware_checkpoint:
+  variant: loss_only
+  selected_update: 1000
+  sha256: f68267f6740fb3bdf987fb215f05b592777d535cce93af1bffe9f74bed90648b
+# This file documents the frozen recipe; the reference scripts are authoritative.

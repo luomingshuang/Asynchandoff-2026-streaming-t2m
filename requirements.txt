@@ -1,0 +1,2 @@
+-e .
+# Install the official generator/evaluator dependencies in their own environments.

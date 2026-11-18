@@ -1,0 +1,22 @@
+{
+  "condition": "history_only",
+  "N": 4370,
+  "repeats": 1,
+  "provider": "motiongpt3",
+  "checkpoint": "C49 shared update800; identical to completed R261 interventions",
+  "change": "remove all later recovery connector calls; retain history-conditioned FD attempts, prefix admission and immutable source bypass",
+  "reference_conditions": "completed R261 full/entry_only/analytic/no_prefetch reused, not rerun",
+  "cached_teacher_readiness": true,
+  "fresh_T2M_latency_claim": false,
+  "frozen_experiments_modified": false,
+  "candidate_sources": "R229/R243/R246 immutable replay",
+  "modes": [
+    "finite"
+  ],
+  "source_SHA256": {
+    "worker.py": "a066b3a020a0899f5a10d38581999d0066ce7712aa2f8fc976d8d77218dcce34",
+    "run.py": "2ca5118801d83f3cf448c0debe9249837a0e38d33c94a380b35f7e18b149697c",
+    "runtime.py": "38a3c6c5ea64f1c9d394833aca762450b79dc61f2955d04266a3c54fa97c82cc",
+    "launch.py": "9460004f8711ee03e9250a6afc3ad067306cfcfcb24f48b4a3288cb87a8c1b0b"
+  }
+}
