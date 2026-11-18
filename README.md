@@ -5,7 +5,7 @@
 
 **Respond while preparing. Connect at a future boundary. Play the full action. Continue from its history.**
 
-[Method](#method) · [Quick start](#quick-start) · [Training](#training) · [Inference](#inference) · [Evaluation](#evaluation) · [Models & assets](#external-models-and-assets) · [Reproducibility](docs/REPRODUCIBILITY.md)
+[Method](#method) · [Quick start](#quick-start) · [Training](#training) · [Inference](#inference) · [Evaluation](#evaluation) · [Models & assets](#external-models-and-assets) · [Reproducibility](docs/REPRODUCIBILITY.md) · [Project page](project/) · [Connector weights](checkpoints/)
 
 ![AsyncHandoff overview](assets/overview.svg)
 
@@ -15,7 +15,7 @@ AsyncHandoff integrates complete actions from a **frozen non-streaming T2M model
 
 This repository contains the connector, analytic construction, training objectives, queue/player implementation, inference entrypoints, and evaluation code. Third-party generators, datasets, evaluator assets, and pretrained weights are obtained from their official sources below.
 
-> **Release status.** Core numerical equivalence and CPU unit tests are verified. Full generator playback and training require external CUDA environments, generated capture data, and connector checkpoints. Checkpoint identities are documented; trained AsyncHandoff checkpoint binaries and the original full-test caches are not bundled. See [asset availability](docs/ASSETS.md) before starting a long run.
+> **Release status.** Core numerical equivalence and CPU unit tests are verified. Full generator playback and training require external CUDA environments, generated capture data, and connector checkpoints. Checkpoint identities are documented; the two selected AsyncHandoff connector checkpoints are included under [`checkpoints/`](checkpoints/), while the original full-test caches are not bundled. See [asset availability](docs/ASSETS.md) before starting a long run.
 
 ## Method
 
@@ -118,6 +118,15 @@ python tools/check_assets.py --scope playback
 
 The reference FD adapter targets the recorded HumanML3D model/VAE layout, with **10 denoising steps and guidance 5**. It does not automatically substitute a newer upstream model. See [docs/ASSETS.md](docs/ASSETS.md) for the exact layout.
 
+## Connector checkpoints
+
+| Checkpoint | Intended use | Selected update |
+| :-- | :-- | --: |
+| [Base connector](checkpoints/base_connector.pt) | Entry + history playback | 800 |
+| [Jerk-aware connector](checkpoints/jerk_aware_connector.pt) | Entry-output evaluation | 1000 |
+
+Both are approximately 0.73 MiB. Verify [SHA-256 and roles](checkpoints/manifest.json). Run `python tools/install_connectors.py` for the reference-script paths, or pass the file directly to `--checkpoint`. These are the exact selected paper artifacts; no retraining was performed for release.
+
 ## Training
 
 Only the connector is optimized; both generators and the metric encoders remain frozen. Training is separated into domain adaptation, semantic refinement, and optional jerk-aware loss refinement:
@@ -155,7 +164,7 @@ Inputs are **unnormalized native HumanML3D features**, not SMPL parameters or jo
 python -m asynchandoff.infer \
   --history history.npy \
   --target target.npy \
-  --checkpoint checkpoints/connector.pt \
+  --checkpoint checkpoints/base_connector.pt \
   --output runs/example/bridge_and_target.npy
 ```
 

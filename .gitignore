@@ -21,3 +21,11 @@ reference/**/best.pt
 reference/**/last.pt
 
 .ruff_cache/
+
+# The two small, author-trained connectors are intentionally versioned.
+!checkpoints/
+checkpoints/*
+!checkpoints/base_connector.pt
+!checkpoints/jerk_aware_connector.pt
+!checkpoints/manifest.json
+!checkpoints/README.md
