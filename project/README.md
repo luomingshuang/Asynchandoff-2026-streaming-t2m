@@ -1,7 +1,13 @@
+## Current visualization gallery
+
+The project page now presents fifteen selected one-minute multi-instruction recordings, five per T2M provider. Download links include the native records, per-case settings and display-processing provenance. Anatomical retargeting, temporal smoothing and ground-clearance IK apply to the displayed mesh; the frozen experiments and manuscript numbers are unchanged. Earlier previews remain archived.
+
 # AsyncHandoff project page
 
-Published URL: https://luomingshuang.github.io/AsyncHandoff/
+Permanent project URL: https://luomingshuang.github.io/AsyncHandoff/
 
-The public deployment is stored in the `AsyncHandoff/` directory of `luomingshuang/luomingshuang.github.io`; this folder mirrors its HTML and current media. It does not depend on a local process. Keep the public repository and GitHub Pages configuration to retain the address.
+This directory contains only the research project website, paper figures, supplementary PDF and selected motion visualization videos. The personal homepage and other project directories are unchanged.
 
-Preview this checkout with `python tools/serve_project.py --port 8000`. The main video uses one persistent player, twelve fresh targets and the original wall-clock timing. It is a selected qualitative run, separate from frozen full-test results. Provenance includes commands, seeds, queue settings, checkpoint identity, timing and surface-fit errors.
+The site uses relative asset URLs and no build dependencies. Keep this directory and the GitHub Pages configuration to retain the URL.
+
+Code repository: https://github.com/luomingshuang/Asynchandoff-2026-streaming-t2m
