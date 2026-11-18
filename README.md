@@ -155,6 +155,18 @@ For capture schemas, initialization dependencies, losses, and safe resumption, r
 
 ## Inference
 
+**Output postprocessing is on by default.** Both commands below retain their raw
+native output and additionally export `*.processed.npz` for visualization, with
+de-jittering, SO(3) smoothing, anatomical IK and floor clearance. Set
+`ASYNCHANDOFF_SMPLH_MODEL` to a licensed `SMPLH_NEUTRAL.npz` and install
+`pip install -e '.[mesh]'` for the full mesh reconstruction used in the project
+videos. Without that asset the explicitly labelled `skeletal-22` profile exports
+joints and rotations. Append `--no-postprocess` for native-only output.
+
+Postprocessing is an output stage after generation, with separately recorded
+cost; it does not alter generator history, target features, admission checks, or
+the paper's frozen timings and results. See [profiles, settings and examples](docs/POSTPROCESSING.md).
+
 ### Build a screened entry transition
 
 Inputs are **unnormalized native HumanML3D features**, not SMPL parameters or joint positions:
