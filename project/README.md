@@ -1,23 +1,7 @@
 # AsyncHandoff project page
 
-A self-contained static academic project page with paper figures, qualitative motion videos, scoped results, checkpoint links and supplementary material.
+Published URL: https://luomingshuang.github.io/AsyncHandoff/
 
-## Preview
+The public deployment is stored in the `AsyncHandoff/` directory of `luomingshuang/luomingshuang.github.io`; this folder mirrors its HTML and current media. It does not depend on a local process. Keep the public repository and GitHub Pages configuration to retain the address.
 
-From the repository root:
-
-```bash
-python tools/serve_project.py --port 8000
-```
-
-Open http://localhost:8000. All videos and figures are local assets. No build step, external JavaScript or tracking service is needed.
-
-## Hosting
-
-The repository remains private. At the time of preparation its GitHub Pages settings required an account upgrade or public repository visibility. This source is ready for static hosting; no visibility change is made automatically. When Pages is available, the provided `.github/workflows/pages.yml` publishes only `project/`.
-
-## Scientific scope
-
-Project-page demonstrations are selected qualitative cases, separate from the frozen full-test observations. Fresh target generation, original display timing, connector identity and case-selection details accompany the media. Paper metrics are kept in their original evaluation scopes. The target's native features and frame order remain unchanged; surface visualization does not refine the generated motion.
-
-The framework and motivation figures are from the paper. Upstream generator weights and third-party data are not rehosted.
+Preview this checkout with `python tools/serve_project.py --port 8000`. The main video uses one persistent player, twelve fresh targets and the original wall-clock timing. It is a selected qualitative run, separate from frozen full-test results. Provenance includes commands, seeds, queue settings, checkpoint identity, timing and surface-fit errors.
