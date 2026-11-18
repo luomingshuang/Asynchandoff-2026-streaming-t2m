@@ -8,4 +8,4 @@ Main runtime: `research_v300_history_return/runtime.py`, with the guarded player
 
 Evaluation: `research_v250_candidate_full/audit.py` for jerk-aware entry output; `research_v300_history_return/worker.py` for cached history-return scoring.
 
-External assets and recorded caches are required. No trained weights, full-test results folders, GPU manager, or private service credentials are included. Machine paths are relocated; the resource adapter is public and non-preemptive. See the source manifest and reproducibility documentation.
+External assets and recorded caches are required. No upstream weights, full-test result folders, GPU manager, or private service credentials are included. The two author-trained connectors are in the repository-level checkpoints folder. Machine paths are relocated; the resource adapter is public and non-preemptive. See the source manifest and reproducibility documentation.
