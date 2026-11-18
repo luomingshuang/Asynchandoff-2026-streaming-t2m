@@ -7,7 +7,7 @@ A self-contained static academic project page with paper figures, qualitative mo
 From the repository root:
 
 ```bash
-python -m http.server 8000 --directory project
+python tools/serve_project.py --port 8000
 ```
 
 Open http://localhost:8000. All videos and figures are local assets. No build step, external JavaScript or tracking service is needed.
